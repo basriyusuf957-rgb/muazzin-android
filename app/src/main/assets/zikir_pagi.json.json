@@ -1,0 +1,127 @@
+{
+  "kategori": "pagi",
+  "versi_data": 1,
+  "catatan": "Susunan zikir pagi berurutan; verifikasi harakat matan & takhrij ke mushaf dan kitab hadis sebelum rilis.",
+  "items": [
+    {
+      "id": "zp_01",
+      "urutan": 1,
+      "judul": "Ayat Kursi (QS. Al-Baqarah: 255)",
+      "jumlah": 1,
+      "label_jumlah": "1x",
+      "arab": "[Matan Ayat Kursi — verifikasi ke mushaf]",
+      "latin": "Allahu la ilaha illa huwal hayyul qayyum...",
+      "arti": "Ringkasan: penetapan keesaan Allah, sifat hidup dan mengurus seluruh makhluk, serta perlindungan dari gangguan.",
+      "sumber": "QS. Al-Baqarah: 255; riwayat keutamaan pagi/petang (perlu cek takhrij)",
+      "audio_url": ""
+    },
+    {
+      "id": "zp_02",
+      "urutan": 2,
+      "judul": "Tiga Surat Perlindungan (Al-Ikhlas, Al-Falaq, An-Nas)",
+      "jumlah": 3,
+      "label_jumlah": "3x",
+      "arab": "[Matan Al-Ikhlas, Al-Falaq, An-Nas — verifikasi ke mushaf]",
+      "latin": "Qul huwallahu ahad... / Qul a'udzu bi rabbil falaq... / Qul a'udzu bi rabbin nas...",
+      "arti": "Ringkasan: permohonan perlindungan kepada Allah dari berbagai keburukan.",
+      "sumber": "HR. Abu Dawud & Tirmidzi (perlu cek derajat)",
+      "audio_url": ""
+    },
+    {
+      "id": "zp_03",
+      "urutan": 3,
+      "judul": "Pembuka Waktu Pagi (Ashbahna wa ashbal mulku lillah)",
+      "jumlah": 1,
+      "label_jumlah": "1x",
+      "arab": "[Matan zikir masuk waktu pagi — verifikasi ke kitab hadis]",
+      "latin": "Ashbahna wa ashbal mulku lillah...",
+      "arti": "Ringkasan: pengakuan bahwa seluruh kekuasaan dan pujian milik Allah di waktu pagi.",
+      "sumber": "HR. Muslim",
+      "audio_url": ""
+    },
+    {
+      "id": "zp_04",
+      "urutan": 4,
+      "judul": "Sayyidul Istighfar",
+      "jumlah": 1,
+      "label_jumlah": "1x",
+      "arab": "[Matan Sayyidul Istighfar — verifikasi ke kitab hadis]",
+      "latin": "Allahumma anta rabbi la ilaha illa anta...",
+      "arti": "Ringkasan: pengakuan rububiyah Allah, ketergantungan hamba, dan permohonan ampun.",
+      "sumber": "HR. Bukhari",
+      "audio_url": ""
+    },
+    {
+      "id": "zp_05",
+      "urutan": 5,
+      "judul": "Tasbih, Tahmid, Tahlil, Takbir (Subhanallahi wa bihamdihi)",
+      "jumlah": 100,
+      "label_jumlah": "100x",
+      "arab": "[Matan Subhanallahi wa bihamdihi — verifikasi ke kitab hadis]",
+      "latin": "Subhanallahi wa bihamdihi",
+      "arti": "Ringkasan: penyucian dan pujian kepada Allah.",
+      "sumber": "HR. Muslim",
+      "audio_url": ""
+    },
+    {
+      "id": "zp_06",
+      "urutan": 6,
+      "judul": "Permohonan Ilmu Bermanfaat, Rezeki Halal, dan Amal Diterima",
+      "jumlah": 1,
+      "label_jumlah": "1x",
+      "arab": "[Matan doa pagi — verifikasi ke kitab hadis]",
+      "latin": "Allahumma inni as'aluka 'ilman nafi'an...",
+      "arti": "Ringkasan: doa meminta ilmu bermanfaat, rezeki yang baik, serta amal yang diterima.",
+      "sumber": "HR. Ibnu Majah & Ahmad (perlu cek derajat)",
+      "audio_url": ""
+    },
+    {
+      "id": "zp_07",
+      "urutan": 7,
+      "judul": "Perlindungan dari Kejahatan Makhluk",
+      "jumlah": 3,
+      "label_jumlah": "3x",
+      "arab": "[Matan A'udzu bikalimatillahit tammati — verifikasi ke kitab hadis]",
+      "latin": "A'udzu bikalimatillahit tammati min syarri ma khalaq",
+      "arti": "Ringkasan: berlindung dengan kalimat Allah yang sempurna dari keburukan ciptaan-Nya.",
+      "sumber": "HR. Muslim",
+      "audio_url": ""
+    },
+    {
+      "id": "zp_08",
+      "urutan": 8,
+      "judul": "Zikir Penjaga Diri (Bismillahilladzi la yadurru...)",
+      "jumlah": 3,
+      "label_jumlah": "3x",
+      "arab": "[Matan Bismillahilladzi... — verifikasi ke kitab hadis]",
+      "latin": "Bismillahilladzi la yadurru ma'asmihi syai'un...",
+      "arti": "Ringkasan: permohonan keselamatan dari bahaya di bumi maupun di langit.",
+      "sumber": "HR. Abu Dawud & Tirmidzi",
+      "audio_url": ""
+    },
+    {
+      "id": "zp_09",
+      "urutan": 9,
+      "judul": "Ridha dengan Allah, Islam, dan Nabi Muhammad",
+      "jumlah": 3,
+      "label_jumlah": "3x",
+      "arab": "[Matan Radhitu billahi rabba... — verifikasi ke kitab hadis]",
+      "latin": "Radhitu billahi rabba, wa bil islami dina, wa bi Muhammadin nabiyya",
+      "arti": "Ringkasan: ikrar keridhaan terhadap Rabb, agama Islam, dan kenabian Muhammad.",
+      "sumber": "HR. Abu Dawud & Tirmidzi (perlu cek derajat)",
+      "audio_url": ""
+    },
+    {
+      "id": "zp_10",
+      "urutan": 10,
+      "judul": "Istighfar & Taubat Harian",
+      "jumlah": 100,
+      "label_jumlah": "100x",
+      "arab": "[Matan Astaghfirullahi wa atubu ilaih — verifikasi ke kitab hadis]",
+      "latin": "Astaghfirullaha wa atubu ilaih",
+      "arti": "Ringkasan: memohon ampun dan bertaubat kepada Allah.",
+      "sumber": "HR. Bukhari & Muslim",
+      "audio_url": ""
+    }
+  ]
+}

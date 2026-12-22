@@ -1,4 +1,1 @@
--keepattributes *Annotation*
--keepclassmembers class * {
-    @androidx.compose.runtime.Composable <methods>;
-}
+# Add project specific ProGuard rules here.

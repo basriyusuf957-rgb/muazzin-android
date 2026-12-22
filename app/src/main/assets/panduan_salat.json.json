@@ -1,0 +1,79 @@
+{
+  "kategori": "salat",
+  "versi_data": 1,
+  "catatan": "Ringkasan langkah sifat salat (tanpa ilustrasi berwajah; gunakan vektor line-art sesuai svg_key).",
+  "items": [
+    {
+      "id": "sl_01",
+      "urutan": 1,
+      "judul": "Menghadap Kiblat & Niat",
+      "deskripsi": "Ringkasan: menghadapkan badan ke arah kiblat; niat berada di dalam hati tanpa perlu dilafalkan.",
+      "arab": "",
+      "sumber": "HR. Bukhari & Muslim",
+      "svg_key": "pose_kiblat"
+    },
+    {
+      "id": "sl_02",
+      "urutan": 2,
+      "judul": "Takbiratul Ihram",
+      "deskripsi": "Ringkasan: mengangkat kedua tangan sejajar bahu atau daun telinga lalu bertakbir memulai salat.",
+      "arab": "[Allahu Akbar]",
+      "sumber": "HR. Bukhari & Muslim",
+      "svg_key": "pose_takbir"
+    },
+    {
+      "id": "sl_03",
+      "urutan": 3,
+      "judul": "Bersedekap & Doa Istiftah",
+      "deskripsi": "Ringkasan: meletakkan tangan kanan di atas punggung tangan kiri/pergelangan di dada, lalu membaca doa istiftah.",
+      "arab": "[Doa Istiftah]",
+      "sumber": "HR. Muslim & Abu Dawud",
+      "svg_key": "pose_sedekap"
+    },
+    {
+      "id": "sl_04",
+      "urutan": 4,
+      "judul": "Membaca Al-Fatihah & Surat",
+      "deskripsi": "Ringkasan: membaca Al-Fatihah pada tiap rakaat, diikuti ayat/surat pada rakaat awal.",
+      "arab": "[QS. Al-Fatihah]",
+      "sumber": "HR. Bukhari & Muslim",
+      "svg_key": "pose_berdiri"
+    },
+    {
+      "id": "sl_05",
+      "urutan": 5,
+      "judul": "Rukuk & Tuma'ninah",
+      "deskripsi": "Ringkasan: bertakbir sambil mengangkat tangan bila sesuai riwayat, punggung rata sejajar, lalu berzikir.",
+      "arab": "[Subhana Rabbiyal 'Adzim]",
+      "sumber": "HR. Bukhari & Muslim",
+      "svg_key": "pose_rukuk"
+    },
+    {
+      "id": "sl_06",
+      "urutan": 6,
+      "judul": "I'tidal",
+      "deskripsi": "Ringkasan: bangkit tegak hingga tuma'ninah sambil membaca tasmi' dan tahmid.",
+      "arab": "[Sami'allahu liman hamidah, Rabbana wa lakal hamd]",
+      "sumber": "HR. Bukhari & Muslim",
+      "svg_key": "pose_itidal"
+    },
+    {
+      "id": "sl_07",
+      "urutan": 7,
+      "judul": "Sujud & Duduk di Antara Dua Sujud",
+      "deskripsi": "Ringkasan: sujud di atas tujuh anggota badan dengan tuma'ninah, lalu duduk iftirasy dan memohon ampun.",
+      "arab": "[Subhana Rabbiyal A'la]",
+      "sumber": "HR. Bukhari & Muslim",
+      "svg_key": "pose_sujud"
+    },
+    {
+      "id": "sl_08",
+      "urutan": 8,
+      "judul": "Tasyahud & Salam",
+      "deskripsi": "Ringkasan: duduk tasyahud awal/akhir, bershalawat, berdoa, lalu salam ke kanan dan kiri.",
+      "arab": "[At-Tahiyyat & Salam]",
+      "sumber": "HR. Bukhari & Muslim",
+      "svg_key": "pose_salam"
+    }
+  ]
+}

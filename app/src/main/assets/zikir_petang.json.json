@@ -1,0 +1,103 @@
+{
+  "kategori": "petang",
+  "versi_data": 1,
+  "catatan": "Susunan zikir petang berurutan; verifikasi harakat matan & takhrij ke mushaf dan kitab hadis sebelum rilis.",
+  "items": [
+    {
+      "id": "zpt_01",
+      "urutan": 1,
+      "judul": "Ayat Kursi (QS. Al-Baqarah: 255)",
+      "jumlah": 1,
+      "label_jumlah": "1x",
+      "arab": "[Matan Ayat Kursi — verifikasi ke mushaf]",
+      "latin": "Allahu la ilaha illa huwal hayyul qayyum...",
+      "arti": "Ringkasan: benteng perlindungan dari gangguan hingga pagi.",
+      "sumber": "QS. Al-Baqarah: 255 (perlu cek takhrij)",
+      "audio_url": ""
+    },
+    {
+      "id": "zpt_02",
+      "urutan": 2,
+      "judul": "Tiga Surat Perlindungan (Al-Ikhlas, Al-Falaq, An-Nas)",
+      "jumlah": 3,
+      "label_jumlah": "3x",
+      "arab": "[Matan Al-Ikhlas, Al-Falaq, An-Nas — verifikasi ke mushaf]",
+      "latin": "Qul huwallahu ahad...",
+      "arti": "Ringkasan: permohonan perlindungan di waktu petang.",
+      "sumber": "HR. Abu Dawud & Tirmidzi",
+      "audio_url": ""
+    },
+    {
+      "id": "zpt_03",
+      "urutan": 3,
+      "judul": "Pembuka Waktu Petang (Amsaina wa amsal mulku lillah)",
+      "jumlah": 1,
+      "label_jumlah": "1x",
+      "arab": "[Matan zikir masuk waktu petang — verifikasi ke kitab hadis]",
+      "latin": "Amsaina wa amsal mulku lillah...",
+      "arti": "Ringkasan: pengakuan seluruh kekuasaan dan pujian milik Allah di waktu petang.",
+      "sumber": "HR. Muslim",
+      "audio_url": ""
+    },
+    {
+      "id": "zpt_04",
+      "urutan": 4,
+      "judul": "Sayyidul Istighfar",
+      "jumlah": 1,
+      "label_jumlah": "1x",
+      "arab": "[Matan Sayyidul Istighfar — verifikasi ke kitab hadis]",
+      "latin": "Allahumma anta rabbi la ilaha illa anta...",
+      "arti": "Ringkasan: istighfar utama penutup hari.",
+      "sumber": "HR. Bukhari",
+      "audio_url": ""
+    },
+    {
+      "id": "zpt_05",
+      "urutan": 5,
+      "judul": "Perlindungan dari Kejahatan Makhluk",
+      "jumlah": 3,
+      "label_jumlah": "3x",
+      "arab": "[Matan A'udzu bikalimatillahit tammati — verifikasi ke kitab hadis]",
+      "latin": "A'udzu bikalimatillahit tammati min syarri ma khalaq",
+      "arti": "Ringkasan: berlindung dari keburukan ciptaan pada malam hari.",
+      "sumber": "HR. Muslim",
+      "audio_url": ""
+    },
+    {
+      "id": "zpt_06",
+      "urutan": 6,
+      "judul": "Zikir Penjaga Diri (Bismillahilladzi...)",
+      "jumlah": 3,
+      "label_jumlah": "3x",
+      "arab": "[Matan Bismillahilladzi... — verifikasi ke kitab hadis]",
+      "latin": "Bismillahilladzi la yadurru ma'asmihi syai'un...",
+      "arti": "Ringkasan: permohonan keselamatan saat memasuki malam.",
+      "sumber": "HR. Abu Dawud & Tirmidzi",
+      "audio_url": ""
+    },
+    {
+      "id": "zpt_07",
+      "urutan": 7,
+      "judul": "Ridha dengan Allah, Islam, dan Nabi Muhammad",
+      "jumlah": 3,
+      "label_jumlah": "3x",
+      "arab": "[Matan Radhitu billahi rabba... — verifikasi ke kitab hadis]",
+      "latin": "Radhitu billahi rabba...",
+      "arti": "Ringkasan: ikrar keridhaan di waktu petang.",
+      "sumber": "HR. Abu Dawud & Tirmidzi",
+      "audio_url": ""
+    },
+    {
+      "id": "zpt_08",
+      "urutan": 8,
+      "judul": "Tasbih, Tahmid, Tahlil, Takbir (Subhanallahi wa bihamdihi)",
+      "jumlah": 100,
+      "label_jumlah": "100x",
+      "arab": "[Matan Subhanallahi wa bihamdihi — verifikasi ke kitab hadis]",
+      "latin": "Subhanallahi wa bihamdihi",
+      "arti": "Ringkasan: penyucian dan pujian kepada Allah.",
+      "sumber": "HR. Muslim",
+      "audio_url": ""
+    }
+  ]
+}

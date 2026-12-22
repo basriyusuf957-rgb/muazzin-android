@@ -1,0 +1,103 @@
+{
+  "kategori": "salat",
+  "versi_data": 1,
+  "catatan": "Zikir ringkas setelah salat fardu; verifikasi matan & takhrij ke kitab hadis sebelum rilis.",
+  "items": [
+    {
+      "id": "zs_01",
+      "urutan": 1,
+      "judul": "Istighfar",
+      "jumlah": 3,
+      "label_jumlah": "3x",
+      "arab": "[Matan Astaghfirullah — verifikasi ke kitab hadis]",
+      "latin": "Astaghfirullah",
+      "arti": "Ringkasan: memohon ampun kepada Allah setelah salam.",
+      "sumber": "HR. Muslim",
+      "audio_url": ""
+    },
+    {
+      "id": "zs_02",
+      "urutan": 2,
+      "judul": "Allahumma antas salam wa minkas salam",
+      "jumlah": 1,
+      "label_jumlah": "1x",
+      "arab": "[Matan Allahumma antas salam... — verifikasi ke kitab hadis]",
+      "latin": "Allahumma antas salam wa minkas salam...",
+      "arti": "Ringkasan: penetapan bahwa sumber keselamatan hanya dari Allah.",
+      "sumber": "HR. Muslim",
+      "audio_url": ""
+    },
+    {
+      "id": "zs_03",
+      "urutan": 3,
+      "judul": "La ilaha illallah wahdahu la syarika lah...",
+      "jumlah": 1,
+      "label_jumlah": "1x",
+      "arab": "[Matan tahlil setelah salat — verifikasi ke kitab hadis]",
+      "latin": "La ilaha illallahu wahdahu la syarika lah...",
+      "arti": "Ringkasan: tauhid dan pujian atas kekuasaan Allah.",
+      "sumber": "HR. Bukhari & Muslim",
+      "audio_url": ""
+    },
+    {
+      "id": "zs_04",
+      "urutan": 4,
+      "judul": "Subhanallah",
+      "jumlah": 33,
+      "label_jumlah": "33x",
+      "arab": "[Matan Subhanallah — verifikasi ke kitab hadis]",
+      "latin": "Subhanallah",
+      "arti": "Ringkasan: menyucikan Allah.",
+      "sumber": "HR. Muslim",
+      "audio_url": ""
+    },
+    {
+      "id": "zs_05",
+      "urutan": 5,
+      "judul": "Alhamdulillah",
+      "jumlah": 33,
+      "label_jumlah": "33x",
+      "arab": "[Matan Alhamdulillah — verifikasi ke kitab hadis]",
+      "latin": "Alhamdulillah",
+      "arti": "Ringkasan: memuji Allah.",
+      "sumber": "HR. Muslim",
+      "audio_url": ""
+    },
+    {
+      "id": "zs_06",
+      "urutan": 6,
+      "judul": "Allahu Akbar",
+      "jumlah": 33,
+      "label_jumlah": "33x",
+      "arab": "[Matan Allahu Akbar — verifikasi ke kitab hadis]",
+      "latin": "Allahu Akbar",
+      "arti": "Ringkasan: mengagungkan Allah.",
+      "sumber": "HR. Muslim",
+      "audio_url": ""
+    },
+    {
+      "id": "zs_07",
+      "urutan": 7,
+      "judul": "Ayat Kursi",
+      "jumlah": 1,
+      "label_jumlah": "1x",
+      "arab": "[Matan Ayat Kursi — verifikasi ke mushaf]",
+      "latin": "Allahu la ilaha illa huwal hayyul qayyum...",
+      "arti": "Ringkasan: zikir pelindung setelah salat fardu.",
+      "sumber": "HR. An-Nasa'i (perlu cek derajat)",
+      "audio_url": ""
+    },
+    {
+      "id": "zs_08",
+      "urutan": 8,
+      "judul": "Tiga Surat Perlindungan",
+      "jumlah": 1,
+      "label_jumlah": "1x",
+      "arab": "[Matan Al-Ikhlas, Al-Falaq, An-Nas — verifikasi ke mushaf]",
+      "latin": "Qul huwallahu ahad...",
+      "arti": "Ringkasan: dibaca setelah salat fardu (3x pada Subuh dan Maghrib).",
+      "sumber": "HR. Abu Dawud & Tirmidzi",
+      "audio_url": ""
+    }
+  ]
+}

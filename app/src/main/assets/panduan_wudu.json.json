@@ -1,0 +1,79 @@
+{
+  "kategori": "wudu",
+  "versi_data": 1,
+  "catatan": "Ringkasan urutan wudu sesuai riwayat; gunakan vektor line-art tanpa wajah sesuai svg_key.",
+  "items": [
+    {
+      "id": "wd_01",
+      "urutan": 1,
+      "judul": "Niat & Basmalah",
+      "deskripsi": "Ringkasan: menghadirkan niat di hati dan menyebut nama Allah sebelum memulai.",
+      "arab": "[Bismillah]",
+      "sumber": "HR. Bukhari & Muslim",
+      "svg_key": "pose_wudu_niat"
+    },
+    {
+      "id": "wd_02",
+      "urutan": 2,
+      "judul": "Membasuh Kedua Telapak Tangan",
+      "deskripsi": "Ringkasan: membasuh telapak tangan hingga pergelangan (umumnya 3x).",
+      "arab": "",
+      "sumber": "HR. Bukhari & Muslim",
+      "svg_key": "pose_wudu_tangan"
+    },
+    {
+      "id": "wd_03",
+      "urutan": 3,
+      "judul": "Berkumur & Istinsyaq/Istintsar",
+      "deskripsi": "Ringkasan: berkumur dan menghirup air ke hidung lalu mengeluarkannya.",
+      "arab": "",
+      "sumber": "HR. Bukhari & Muslim",
+      "svg_key": "pose_wudu_kumur"
+    },
+    {
+      "id": "wd_04",
+      "urutan": 4,
+      "judul": "Membasuh Wajah",
+      "deskripsi": "Ringkasan: membasuh seluruh wajah dari batas tumbuh rambut hingga dagu dan antar telinga.",
+      "arab": "",
+      "sumber": "QS. Al-Ma'idah: 6",
+      "svg_key": "pose_wudu_wajah"
+    },
+    {
+      "id": "wd_05",
+      "urutan": 5,
+      "judul": "Membasuh Kedua Tangan hingga Siku",
+      "deskripsi": "Ringkasan: membasuh tangan kanan lalu kiri sampai menyertakan siku.",
+      "arab": "",
+      "sumber": "QS. Al-Ma'idah: 6",
+      "svg_key": "pose_wudu_lengan"
+    },
+    {
+      "id": "wd_06",
+      "urutan": 6,
+      "judul": "Mengusap Kepala & Telinga",
+      "deskripsi": "Ringkasan: mengusap dari depan kepala ke belakang lalu kembali, dilanjutkan bagian dalam/luar telinga.",
+      "arab": "",
+      "sumber": "HR. Bukhari & Muslim",
+      "svg_key": "pose_wudu_kepala"
+    },
+    {
+      "id": "wd_07",
+      "urutan": 7,
+      "judul": "Membasuh Kedua Kaki hingga Mata Kaki",
+      "deskripsi": "Ringkasan: membasuh kaki kanan lalu kiri sampai mata kaki, termasuk sela jari.",
+      "arab": "",
+      "sumber": "QS. Al-Ma'idah: 6",
+      "svg_key": "pose_wudu_kaki"
+    },
+    {
+      "id": "wd_08",
+      "urutan": 8,
+      "judul": "Zikir Setelah Wudu",
+      "deskripsi": "Ringkasan: membaca syahadat dan doa penutup wudu yang diriwayatkan.",
+      "arab": "[Asyhadu an la ilaha illallah...]",
+      "sumber": "HR. Muslim",
+      "svg_key": "pose_wudu_doa"
+    }
+  ]
+}
