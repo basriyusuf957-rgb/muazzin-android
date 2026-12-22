@@ -17,17 +17,20 @@ import kotlin.math.tan
 
 object PrayerTimeCalculator {
     val cityPresets = listOf(
-        CityPreset("Mamuju", "WITA", 8.0, -2.6770, 118.8886),
-        CityPreset("Polewali Mandar", "WITA", 8.0, -3.4139, 119.3435),
-        CityPreset("Makassar", "WITA", 8.0, -5.1477, 119.4327),
-        CityPreset("Palu", "WITA", 8.0, -0.9003, 119.8780),
-        CityPreset("Jakarta", "WIB", 7.0, -6.2088, 106.8456)
+        CityPreset("Mamuju", "WITA (UTC+8)", 8.0, -2.6770, 118.8886, 8980),
+        CityPreset("Jakarta", "WIB (UTC+7)", 7.0, -6.2088, 106.8456, 7920),
+        CityPreset("Makassar", "WITA (UTC+8)", 8.0, -5.1477, 119.4327, 9120),
+        CityPreset("Jayapura", "WIT (UTC+9)", 9.0, -2.5337, 140.7181, 10500)
     )
 
     private const val KAABA_LAT = 21.4225
     private const val KAABA_LON = 39.8262
 
-    fun calculateToday(city: CityPreset): List<PrayerScheduleItem> {
+    fun calculateToday(
+        city: CityPreset,
+        ihtiyatMinutes: Int = 0,
+        method: String = "Kemenag RI"
+    ): List<PrayerScheduleItem> {
         val cal = Calendar.getInstance()
         val year = cal.get(Calendar.YEAR)
         val month = cal.get(Calendar.MONTH) + 1
@@ -36,7 +39,7 @@ object PrayerTimeCalculator {
         val jd = julianDate(year, month, day) - city.longitude / (15.0 * 24.0)
         val (decl, eqTime) = sunPosition(jd)
 
-        val fajrAngle = -20.0
+        val fajrAngle = if (method == "Umm al-Qura") -18.5 else -20.0
         val ishaAngle = -18.0
         val sunriseAngle = -0.833
 
@@ -44,18 +47,33 @@ object PrayerTimeCalculator {
         val sunrise = dhuhr - hourAngle(sunriseAngle, city.latitude, decl) / 15.0
         val sunset = dhuhr + hourAngle(sunriseAngle, city.latitude, decl) / 15.0
         val fajr = dhuhr - hourAngle(fajrAngle, city.latitude, decl) / 15.0
-        val isha = dhuhr + hourAngle(ishaAngle, city.latitude, decl) / 15.0
+        val isha = if (method == "Umm al-Qura") {
+            sunset + 1.5
+        } else {
+            dhuhr + hourAngle(ishaAngle, city.latitude, decl) / 15.0
+        }
         val asr = dhuhr + asrHourAngle(1.0, city.latitude, decl) / 15.0
 
-        val ihtiyat = 2.0 / 60.0
-
         return listOf(
-            PrayerScheduleItem("Subuh", formatHour(fajr + ihtiyat), "Fajar shadiq"),
-            PrayerScheduleItem("Terbit", formatHour(sunrise), "Waktu syuruq"),
-            PrayerScheduleItem("Dzuhur", formatHour(dhuhr + ihtiyat), "Tengah hari"),
-            PrayerScheduleItem("Ashar", formatHour(asr + ihtiyat), "Mazhab Syafi'i"),
-            PrayerScheduleItem("Maghrib", formatHour(sunset + ihtiyat), "Matahari terbenam"),
-            PrayerScheduleItem("Isya", formatHour(isha + ihtiyat), "Malam")
+            buildItem("Subuh", fajr, ihtiyatMinutes),
+            buildItem("Syuruq", sunrise, 0),
+            buildItem("Dzuhur", dhuhr, ihtiyatMinutes),
+            buildItem("Ashar", asr, ihtiyatMinutes),
+            buildItem("Maghrib", sunset, ihtiyatMinutes),
+            buildItem("Isya", isha, ihtiyatMinutes)
+        )
+    }
+
+    private fun buildItem(name: String, rawHour: Double, offsetMin: Int): PrayerScheduleItem {
+        val normalized = fixHour(rawHour + 0.5 / 60.0)
+        val baseMin = floor(normalized * 60.0).toInt()
+        val totalMin = ((baseMin + offsetMin) % 1440 + 1440) % 1440
+        val h = totalMin / 60
+        val m = totalMin % 60
+        return PrayerScheduleItem(
+            name = name,
+            time = String.format(Locale.US, "%02d:%02d", h, m),
+            minutesFromMidnight = totalMin
         )
     }
 
@@ -68,8 +86,7 @@ object PrayerTimeCalculator {
 
         val y = sin(dLon)
         val x = cos(lat1) * tan(lat2) - sin(lat1) * cos(dLon)
-        val bearing = atan2(y, x).toDeg()
-        return (bearing + 360.0) % 360.0
+        return (atan2(y, x).toDeg() + 360.0) % 360.0
     }
 
     private fun julianDate(year: Int, month: Int, day: Int): Double {
@@ -105,15 +122,10 @@ object PrayerTimeCalculator {
     }
 
     private fun asrHourAngle(factor: Double, latDeg: Double, declDeg: Double): Double {
-        val angle = -atan(1.0 / (factor + tan(abs(latDeg - declDeg).toRad()))).toDeg()
-        return hourAngle(angle, latDeg, declDeg)
-    }
-
-    private fun formatHour(hourValue: Double): String {
-        val normalized = fixHour(hourValue + 0.5 / 60.0)
-        val h = floor(normalized).toInt()
-        val m = floor((normalized - h) * 60.0).toInt()
-        return String.format(Locale.US, "%02d:%02d", h, m)
+        // Sudut matahari saat panjang bayangan = factor + bayangan saat zawal
+        val cotLatDecl = tan(abs(latDeg - declDeg).toRad())
+        val sunAltDeg = atan(1.0 / (factor + cotLatDecl)).toDeg()
+        return hourAngle(sunAltDeg, latDeg, declDeg)
     }
 
     private fun fixAngle(a: Double): Double = (a % 360.0 + 360.0) % 360.0
