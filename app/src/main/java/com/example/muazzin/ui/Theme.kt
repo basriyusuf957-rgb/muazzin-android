@@ -4,25 +4,35 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.darkColorScheme
 import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
-import androidx.compose.ui.graphics.Color
 
-private val LightColors = lightColorScheme(
-    primary = EmeraldPrimary,
-    onPrimary = Color.White,
-    primaryContainer = EmeraldSoft,
-    onPrimaryContainer = EmeraldDark,
-    secondary = GoldAccent,
-    background = SurfaceLight,
-    surface = CardLight,
-    onBackground = TextPrimary,
-    onSurface = TextPrimary
+private val LightColorScheme = lightColorScheme(
+    primary = MuazzinPrimary,
+    onPrimary = MuazzinSurfaceLight,
+    primaryContainer = MuazzinPrimarySoft,
+    onPrimaryContainer = MuazzinPrimary,
+    secondary = MuazzinAccent,
+    background = MuazzinBgLight,
+    onBackground = MuazzinTextLight,
+    surface = MuazzinSurfaceLight,
+    onSurface = MuazzinTextLight,
+    surfaceVariant = MuazzinPrimarySoft,
+    onSurfaceVariant = MuazzinMutedLight,
+    outline = MuazzinBorderLight
 )
 
-private val DarkColors = darkColorScheme(
-    primary = Color(0xFF2DD4BF),
-    secondary = Color(0xFFFBBF24),
-    background = SurfaceDark,
-    surface = CardDark
+private val DarkColorScheme = darkColorScheme(
+    primary = MuazzinPrimaryDarkMode,
+    onPrimary = MuazzinTextDark,
+    primaryContainer = MuazzinPrimarySoftDark,
+    onPrimaryContainer = MuazzinTextDark,
+    secondary = MuazzinAccent,
+    background = MuazzinBgDark,
+    onBackground = MuazzinTextDark,
+    surface = MuazzinSurfaceDark,
+    onSurface = MuazzinTextDark,
+    surfaceVariant = MuazzinPrimarySoftDark,
+    onSurfaceVariant = MuazzinMutedDark,
+    outline = MuazzinBorderDark
 )
 
 @Composable
@@ -31,7 +41,7 @@ fun MuazzinTheme(
     content: @Composable () -> Unit
 ) {
     MaterialTheme(
-        colorScheme = if (darkTheme) DarkColors else LightColors,
+        colorScheme = if (darkTheme) DarkColorScheme else LightColorScheme,
         content = content
     )
 }
